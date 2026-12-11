@@ -1,125 +1,125 @@
 {
-  "checked_at": "2026-12-04T13:27:58Z",
+  "checked_at": "2026-12-11T15:15:31Z",
   "rate_limited": false,
   "repos": {
     "0xMarcio/pocindex": {
       "default_branch": "main",
-      "last_update": "2026-12-04",
+      "last_update": "2026-12-11",
       "not_found": false,
-      "pushed_at": "2026-12-04T08:55:50Z",
-      "stars": 1599
+      "pushed_at": "2026-12-11T14:26:07Z",
+      "stars": 1614
     },
     "BaaRai/ARTEX": {
       "default_branch": "main",
-      "last_update": "2026-12-04",
+      "last_update": "2026-12-11",
       "not_found": false,
-      "pushed_at": "2026-12-04T12:09:13Z",
-      "stars": 31886
+      "pushed_at": "2026-12-11T15:11:55Z",
+      "stars": 37665
     },
     "Fortiphyd/GRFICSv3": {
       "default_branch": "main",
       "last_update": "2026-11-11",
       "not_found": false,
       "pushed_at": "2026-11-11T22:55:23Z",
-      "stars": 316
+      "stars": 320
     },
     "Gentleman-Programming/engram": {
       "default_branch": "main",
-      "last_update": "2026-11-24",
+      "last_update": "2026-12-10",
       "not_found": false,
-      "pushed_at": "2026-11-24T07:41:10Z",
-      "stars": 8405
+      "pushed_at": "2026-12-10T14:29:11Z",
+      "stars": 8522
     },
     "Gentleman-Programming/gentle-ai": {
       "default_branch": "main",
-      "last_update": "2026-12-04",
+      "last_update": "2026-12-10",
       "not_found": false,
-      "pushed_at": "2026-12-04T00:52:01Z",
-      "stars": 9759
+      "pushed_at": "2026-12-11T00:15:16Z",
+      "stars": 9933
     },
     "Graphify-Labs/graphify": {
       "default_branch": "v8",
-      "last_update": "2026-12-03",
+      "last_update": "2026-12-09",
       "not_found": false,
-      "pushed_at": "2026-12-03T21:34:32Z",
-      "stars": 156919
+      "pushed_at": "2026-12-09T01:27:19Z",
+      "stars": 159782
     },
     "ITI/ICS-Security-Tools": {
       "default_branch": "master",
       "last_update": "2026-11-01",
       "not_found": false,
       "pushed_at": "2026-11-01T19:23:56Z",
-      "stars": 2091
+      "stars": 2096
     },
     "JoasASantos/Offensive-Security-AI-Models": {
       "default_branch": "main",
       "last_update": "2026-11-27",
       "not_found": false,
       "pushed_at": "2026-11-27T03:55:14Z",
-      "stars": 895
+      "stars": 908
     },
     "Niko1221/Strata": {
       "default_branch": "main",
-      "last_update": "2026-12-03",
+      "last_update": "2026-12-09",
       "not_found": false,
-      "pushed_at": "2026-12-03T21:21:17Z",
-      "stars": 50682
+      "pushed_at": "2026-12-10T04:19:13Z",
+      "stars": 60404
     },
     "SnaffCon/Snaffler": {
       "default_branch": "master",
       "last_update": "2026-02-27",
       "not_found": false,
       "pushed_at": "2026-02-27T00:57:16Z",
-      "stars": 3007
+      "stars": 3012
     },
     "arthaud/git-dumper": {
       "default_branch": "master",
-      "last_update": "2026-08-28",
+      "last_update": "2026-12-11",
       "not_found": false,
-      "pushed_at": "2026-09-06T10:08:51Z",
-      "stars": 2723
+      "pushed_at": "2026-12-11T09:47:53Z",
+      "stars": 2731
     },
     "bee-san/Ciphey": {
       "default_branch": "master",
       "last_update": "2026-11-06",
       "not_found": false,
-      "pushed_at": "2026-12-01T03:33:58Z",
-      "stars": 21809
+      "pushed_at": "2026-12-05T19:32:40Z",
+      "stars": 21825
     },
     "blackhillsinfosec/WifiForge": {
       "default_branch": "main",
       "last_update": "2026-11-02",
       "not_found": false,
       "pushed_at": "2026-11-02T20:59:47Z",
-      "stars": 1247
+      "stars": 1250
     },
     "caido/caido": {
       "default_branch": "main",
       "last_update": "2026-10-30",
       "not_found": false,
       "pushed_at": "2026-11-27T19:37:43Z",
-      "stars": 2766
+      "stars": 2772
     },
     "claration/impactor": {
       "default_branch": "main",
       "last_update": "2026-11-17",
       "not_found": false,
       "pushed_at": "2026-11-17T00:49:25Z",
-      "stars": 4071
+      "stars": 4081
     },
     "colbymchenry/codegraph": {
       "default_branch": "main",
-      "last_update": "2026-12-04",
+      "last_update": "2026-12-11",
       "not_found": false,
-      "pushed_at": "2026-12-04T06:56:57Z",
-      "stars": 79541
+      "pushed_at": "2026-12-11T06:43:18Z",
+      "stars": 80062
     },
     "collin80/SavvyCAN": {
       "default_branch": "QT6WIP",
-      "last_update": "2026-12-04",
+      "last_update": "2026-12-10",
       "not_found": false,
-      "pushed_at": "2026-12-04T03:24:57Z",
-      "stars": 1970
+      "pushed_at": "2026-12-10T00:53:26Z",
+      "stars": 1978
     },
     "cyberaz0r/thc-ssl-dos_mod": {
       "default_branch": "main",
@@ -133,42 +133,42 @@
       "last_update": "2021-04-15",
       "not_found": false,
       "pushed_at": "2021-04-15T11:26:55Z",
-      "stars": 1633
+      "stars": 1632
     },
     "danielmiessler/SecLists": {
       "default_branch": "master",
-      "last_update": "2026-12-04",
+      "last_update": "2026-12-11",
       "not_found": false,
-      "pushed_at": "2026-12-04T11:10:39Z",
-      "stars": 75138
+      "pushed_at": "2026-12-11T11:12:08Z",
+      "stars": 75259
     },
     "davtur19/DotGit": {
       "default_branch": "master",
       "last_update": "2026-10-20",
       "not_found": false,
       "pushed_at": "2026-10-20T23:52:16Z",
-      "stars": 485
+      "stars": 487
     },
     "debpalash/VoiceStudio": {
       "default_branch": "main",
-      "last_update": "2026-12-04",
+      "last_update": "2026-12-11",
       "not_found": false,
-      "pushed_at": "2026-12-04T10:32:06Z",
-      "stars": 122541
+      "pushed_at": "2026-12-11T15:00:36Z",
+      "stars": 125975
     },
     "dronesploit/dronesploit": {
       "default_branch": "main",
       "last_update": "2024-11-23",
       "not_found": false,
       "pushed_at": "2024-11-23T13:13:00Z",
-      "stars": 2208
+      "stars": 2211
     },
     "flipkart-incubator/Astra": {
       "default_branch": "master",
       "last_update": "2024-05-21",
       "not_found": false,
       "pushed_at": "2024-06-05T17:35:29Z",
-      "stars": 2679
+      "stars": 2676
     },
     "frangelbarrera/industrial-scanner": {
       "default_branch": "main",
@@ -181,15 +181,15 @@
       "default_branch": "pioarduino",
       "last_update": "2026-12-01",
       "not_found": false,
-      "pushed_at": "2026-12-01T21:06:34Z",
-      "stars": 6474
+      "pushed_at": "2026-12-06T10:13:56Z",
+      "stars": 6519
     },
     "huntergregal/mimipenguin": {
       "default_branch": "master",
       "last_update": "2025-09-05",
       "not_found": false,
       "pushed_at": "2025-09-05T16:43:43Z",
-      "stars": 4191
+      "stars": 4199
     },
     "jpalanco/nmap-scada": {
       "default_branch": "master",
@@ -203,14 +203,14 @@
       "last_update": "2021-11-01",
       "not_found": false,
       "pushed_at": "2021-11-01T21:47:10Z",
-      "stars": 366
+      "stars": 368
     },
     "lycheeverse/lychee": {
       "default_branch": "master",
       "last_update": "2026-11-12",
       "not_found": false,
-      "pushed_at": "2026-11-30T12:46:07Z",
-      "stars": 4177
+      "pushed_at": "2026-12-07T12:45:58Z",
+      "stars": 4199
     },
     "mikeryan/crackle": {
       "default_branch": "master",
@@ -231,7 +231,7 @@
       "last_update": "2026-09-29",
       "not_found": false,
       "pushed_at": "2026-09-29T00:13:22Z",
-      "stars": 875
+      "stars": 878
     },
     "nirajkharel/AD-Pentesting-Notes": {
       "default_branch": "main",
@@ -245,49 +245,49 @@
       "last_update": "2026-11-12",
       "not_found": false,
       "pushed_at": "2026-11-12T13:13:26Z",
-      "stars": 418
+      "stars": 421
     },
     "nmatt0/moria": {
       "default_branch": "master",
       "last_update": "2026-12-02",
       "not_found": false,
       "pushed_at": "2026-12-02T21:11:17Z",
-      "stars": 485
+      "stars": 487
     },
     "nomi-sec/PoC-in-GitHub": {
       "default_branch": "master",
-      "last_update": "2026-12-04",
+      "last_update": "2026-12-11",
       "not_found": false,
-      "pushed_at": "2026-12-04T07:55:24Z",
-      "stars": 8250
+      "pushed_at": "2026-12-11T13:58:36Z",
+      "stars": 8266
     },
     "pr0v3rbs/FirmAE": {
       "default_branch": "master",
       "last_update": "2026-06-24",
       "not_found": false,
       "pushed_at": "2026-06-24T15:34:02Z",
-      "stars": 980
+      "stars": 985
     },
     "scipag/nac_bypass": {
       "default_branch": "master",
       "last_update": "2026-10-21",
       "not_found": false,
       "pushed_at": "2026-10-21T12:35:14Z",
-      "stars": 399
+      "stars": 402
     },
     "securing/gattacker": {
       "default_branch": "master",
       "last_update": "2018-10-03",
       "not_found": false,
       "pushed_at": "2022-01-31T05:53:09Z",
-      "stars": 857
+      "stars": 858
     },
     "sfl0r3nz05/ICSsVirtualForCiberSec": {
       "default_branch": "main",
       "last_update": "2023-06-21",
       "not_found": false,
       "pushed_at": "2023-06-28T10:58:17Z",
-      "stars": 31
+      "stars": 32
     },
     "sfl0r3nz05/OT-NWbasedOnGNS3": {
       "default_branch": "master",
@@ -301,14 +301,14 @@
       "last_update": "2025-12-21",
       "not_found": false,
       "pushed_at": "2025-12-21T11:52:01Z",
-      "stars": 1598
+      "stars": 1606
     },
     "swisskyrepo/PayloadsAllTheThings": {
       "default_branch": "master",
-      "last_update": "2026-10-30",
+      "last_update": "2026-12-09",
       "not_found": false,
-      "pushed_at": "2026-10-30T15:58:03Z",
-      "stars": 83205
+      "pushed_at": "2026-12-09T09:22:32Z",
+      "stars": 83405
     },
     "twelvesec/PwnPad": {
       "default_branch": "main",
@@ -319,31 +319,31 @@
     },
     "upstash/context7": {
       "default_branch": "master",
-      "last_update": "2026-12-04",
+      "last_update": "2026-12-11",
       "not_found": false,
-      "pushed_at": "2026-12-04T13:21:07Z",
-      "stars": 65862
+      "pushed_at": "2026-12-11T15:09:11Z",
+      "stars": 66249
     },
     "v12-security/pocs": {
       "default_branch": "main",
       "last_update": "2026-11-27",
       "not_found": false,
       "pushed_at": "2026-11-27T16:25:35Z",
-      "stars": 1190
+      "stars": 1194
     },
     "vxcontrol/pentagi": {
       "default_branch": "main",
-      "last_update": "2026-10-22",
+      "last_update": "2026-12-05",
       "not_found": false,
-      "pushed_at": "2026-11-13T23:40:49Z",
-      "stars": 35679
+      "pushed_at": "2026-12-08T04:02:16Z",
+      "stars": 36060
     },
     "zakharb/labshock": {
       "default_branch": "main",
       "last_update": "2026-05-28",
       "not_found": false,
       "pushed_at": "2026-05-28T16:39:14Z",
-      "stars": 816
+      "stars": 817
     }
   }
 }
